@@ -1,0 +1,10 @@
+syntax = "proto3";
+message ChargeReading {
+  optional int32 volts = 1;
+  repeated string tags = 2;
+  repeated Sample readings = 3;
+}
+message Sample {
+  int64 timestamp_ms = 1;
+  double current_amps = 2;
+}

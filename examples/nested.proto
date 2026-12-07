@@ -1,0 +1,3 @@
+syntax = "proto3";
+message ChargeReading { repeated Reading readings = 1; }
+message Reading { repeated int32 samples = 1; }
